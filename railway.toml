@@ -1,0 +1,6 @@
+[build]
+command = "composer install --no-dev"
+
+[deploy]
+# Railpack (FrankenPHP) auto-detects Laravel and serves on port 8080
+# No custom start command needed
